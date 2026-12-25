@@ -54,7 +54,7 @@ internal static class Program
     }
 
     private static string BuildCommandLine(IEnumerable<string> args) => string.Join(" ", args.Select(arg =>
-        arg.Any(char.IsWhiteSpace) ? "\"" + arg.Replace("\"", "\\\\"") + "\"" : arg));
+        arg.Any(char.IsWhiteSpace) ? "\"" + arg.Replace("\"", "\\\"") + "\"" : arg));
 
     private const string HelpText =
         "Gromit-MPX for Windows 1.9.0\n\n" +
