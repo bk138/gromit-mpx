@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Gromit-MPX</AssemblyName>
+    <ApplicationIcon>data\gromit-mpx.ico</ApplicationIcon>
+    <StartupObject>GromitMPX.Windows.Program</StartupObject>
+    <RootNamespace>GromitMPX.Windows</RootNamespace>
+    <Version>1.9.0-windows</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="data\gromit-mpx.cfg" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="data\gromit-mpx.ico" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="data\gromit-mpx-active.ico" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="LICENSE" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
